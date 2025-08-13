@@ -1,0 +1,7 @@
+.custom-icon-color .swal2-success-circular-line-left,
+.custom-icon-color .swal2-success-circular-line-right,
+.custom-icon-color .swal2-success-fix,
+.custom-icon-color .swal2-success-line-tip,
+.custom-icon-color .swal2-success-line-long {
+  background-color: black !important;
+}
